@@ -18,6 +18,17 @@ Travel photo art album and offline HTML flipbook.
 [按任务浏览欧八同学的全部工具](https://github.com/ouxxyy/ouba-classmate#按需求找)；如果本项目有帮助，欢迎收藏当前仓库。
 <!-- discovery:end -->
 
+<!-- facts:start -->
+### 30 秒速览（At a Glance · 更新于 2026-12-08）
+
+| 维度 | 真实能力与边界 |
+| --- | --- |
+| 核心产出 | 对 **10–30 张**旅行照片先出 4 种风格小样确认，再封装为单文件离线 3D 翻页 HTML 相册（支持浏览器打印 PDF） |
+| 成本与边界 | 原图只读；成品 HTML 支持完全离线翻阅，艺术化生成阶段依赖宿主或云端图像模型（可能产生调用费） |
+| 配套说明 | [工具详情页（oubacareer.com）](https://oubacareer.com/tools/travel-art-album-skill/) · [合集主仓 ouba-classmate](https://github.com/ouxxyy/ouba-classmate) |
+| 开源协议与收藏 | MIT 开源；`npx skills add ouxxyy/ouba-classmate --skill travel-art-album`（欢迎点 ★ Star） |
+<!-- facts:end -->
+
 <!-- hero:start -->
 
 <p>
